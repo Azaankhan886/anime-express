@@ -7,7 +7,7 @@ const PORT    = process.env.PORT || 3000;
 app.use(cors());
 
 // ── Telegram Config ────────────────────────────────────────────
-const TELEGRAM_TOKEN = '8489293279:AAFFkUj_oTwvrXGNZjlGEvR4uC91mvWcHms';
+const TELEGRAM_TOKEN = '8489293279:AAG9dMMmG6oESdiV7nvXNxF6_69nq-GtcTE';
 const CHAT_ID        = '8489293279';
 
 async function sendTelegram(userIP, ipData, userAgent, blocked) {
